@@ -1,0 +1,3 @@
+Welcome to the SWEN-101-Group1 wiki!
+
+Website: https://pdc1601.github.io/SWEN-101-Group1/
